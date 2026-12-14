@@ -3,28 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LUZ Laser Studio | Premium Laser Hair Removal — London, UK</title>
-  <meta name="description" content="Private, personalized luxury laser hair removal in Central London (Adam House, 7 John Adam St, WC2N 6AA). View official price list & book via WhatsApp." />
+  <title>LUZ Laser Studio | Laser Hair Removal — London</title>
+  <meta name="description" content="Private laser hair removal in Central London (7 John Adam St, WC2N 6AA). Build your custom session and book via WhatsApp." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            serif: ['Cormorant Garamond', 'serif'],
-            sans: ['Montserrat', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
           },
           colors: {
-            luz: {
-              bg: '#070709',
-              card: '#0F0F13',
-              surface: '#16161C',
-              champagne: '#E5CFA4',
-              gold: '#C9A456',
-              goldDeep: '#9E7B32',
+            studio: {
+              bg: '#09090B',
+              panel: '#111115',
+              field: '#18181D',
+              gold: '#D4AF37',
+              champagne: '#E6CFA0',
+              line: 'rgba(255, 255, 255, 0.09)',
             }
           }
         }
@@ -33,841 +32,430 @@
   </script>
   <style>
     body {
-      background-color: #070709;
-      color: #F4F4F5;
-      font-family: 'Montserrat', sans-serif;
+      background-color: #09090B;
+      color: #F4F4F6;
+      font-family: 'Plus Jakarta Sans', sans-serif;
     }
-    .champagne-text {
-      background: linear-gradient(135deg, #F4E6C8 0%, #DFC38D 45%, #B89143 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+    .gold-cta {
+      background-color: #D4AF37;
+      color: #09090B;
     }
-    .champagne-btn {
-      background: linear-gradient(135deg, #EAD5AC 0%, #C8A252 100%);
-      color: #070709;
+    .gold-cta:hover {
+      background-color: #E2BE48;
     }
-    .champagne-btn:hover {
-      background: linear-gradient(135deg, #F5E5C6 0%, #D6B163 100%);
+    .area-btn.active {
+      border-color: #D4AF37;
+      background-color: rgba(212, 175, 55, 0.12);
     }
-    .champagne-border {
-      border-color: rgba(229, 207, 164, 0.24);
-    }
-    .hero-backdrop {
-      background:
-        radial-gradient(circle at 82% 20%, rgba(201, 164, 86, 0.14) 0%, rgba(7, 7, 9, 0) 48%),
-        radial-gradient(circle at 12% 85%, rgba(229, 207, 164, 0.08) 0%, rgba(7, 7, 9, 0) 42%),
-        #070709;
-    }
-    .ribbon-card {
-      position: relative;
-      overflow: hidden;
-    }
-    .ribbon-card::after {
-      content: '';
-      position: absolute;
-      top: -20%;
-      right: -45px;
-      width: 90px;
-      height: 140%;
-      background: linear-gradient(180deg, rgba(244, 230, 200, 0.16) 0%, rgba(201, 164, 86, 0.06) 50%, rgba(244, 230, 200, 0.16) 100%);
-      border-left: 1.5px solid rgba(229, 207, 164, 0.45);
-      border-radius: 50%;
-      pointer-events: none;
-    }
-    .area-card {
-      transition: all 0.2s ease;
-    }
-    .area-card.selected {
-      border-color: #DFC38D;
-      background: linear-gradient(135deg, rgba(229, 207, 164, 0.14) 0%, rgba(22, 22, 28, 0.96) 100%);
-      box-shadow: 0 0 0 1px rgba(229, 207, 164, 0.4);
-    }
-    .area-card.selected .area-check {
-      background-color: #DFC38D;
-      border-color: #DFC38D;
-      color: #070709;
-    }
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
-    }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
+    .area-btn.active .area-tick {
+      background-color: #D4AF37;
+      border-color: #D4AF37;
+      color: #09090B;
     }
   </style>
 </head>
-<body class="antialiased overflow-x-hidden selection:bg-luz-champagne selection:text-luz-bg">
+<body class="antialiased overflow-x-hidden">
 
-  <!-- Top Info Strip -->
-  <div class="bg-[#0B0B0F] border-b border-white/10 text-[11px] text-zinc-400">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
-      <div class="flex items-center gap-3 sm:gap-4 truncate">
-        <span class="text-luz-champagne">✦</span>
-        <span class="truncate">Adam House, 7 John Adam St, Central London WC2N 6AA</span>
-        <span class="hidden md:inline text-zinc-700">|</span>
-        <span class="hidden md:inline text-zinc-300" data-i18n="topHours">Tue – Sat from 11:30 AM</span>
-      </div>
-      <div class="flex items-center gap-3 shrink-0">
-        <span class="text-luz-champagne font-medium">★ 5.0 Google Rated</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Sticky Navigation Header -->
-  <header class="sticky top-0 z-40 bg-luz-bg/92 backdrop-blur-md border-b border-white/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-3">
-      <a href="#" class="flex items-center gap-3 shrink-0">
-        <div class="w-10 h-10 rounded-full bg-luz-card border border-luz-champagne/45 flex items-center justify-center shadow-md">
-          <svg class="w-6 h-6" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="luzChampagne" x1="8" y1="8" x2="32" y2="32" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#F6E8CC"/>
-                <stop offset="0.55" stop-color="#D7B776"/>
-                <stop offset="1" stop-color="#9E7B32"/>
-              </linearGradient>
-            </defs>
-            <path d="M12.5 8.5H16.3V26.7H29.5V30.5H12.5V8.5Z" fill="url(#luzChampagne)"/>
-            <path d="M16.5 26.5L28 15" stroke="url(#luzChampagne)" stroke-width="1.5" stroke-linecap="round"/>
-            <path d="M28.8 9.2L29.8 12.3L32.9 13.3L29.8 14.3L28.8 17.4L27.8 14.3L24.7 13.3L27.8 12.3L28.8 9.2Z" fill="#F6E8CC"/>
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-studio-bg/90 backdrop-blur border-b border-studio-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full border border-studio-gold/50 bg-studio-panel flex items-center justify-center">
+          <svg class="w-5 h-5" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 7H13.5V24H26V27.5H10V7Z" fill="#E6CFA0"/>
+            <path d="M25.5 7.5L26.4 10.3L29.2 11.2L26.4 12.1L25.5 14.9L24.6 12.1L21.8 11.2L24.6 10.3L25.5 7.5Z" fill="#D4AF37"/>
           </svg>
         </div>
-        <div>
-          <span class="block text-lg sm:text-xl font-semibold tracking-[0.32em] text-white leading-none">LUZ</span>
-          <span class="block text-[9px] font-medium tracking-[0.28em] text-luz-champagne uppercase mt-1">LASER STUDIO</span>
+        <div class="leading-none">
+          <span class="block text-sm font-semibold tracking-[0.28em] text-white">LUZ</span>
+          <span class="block text-[9px] font-medium tracking-[0.24em] text-studio-champagne uppercase mt-1">LASER STUDIO</span>
         </div>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-7 text-[11px] uppercase tracking-[0.2em] text-zinc-300 font-medium">
-        <a href="#price-list" class="hover:text-luz-champagne transition" data-i18n="navPrices">Price List</a>
-        <a href="#studio" class="hover:text-luz-champagne transition" data-i18n="navStudio">The Studio</a>
-        <a href="#specialists" class="hover:text-luz-champagne transition" data-i18n="navSpec">Specialists</a>
-        <a href="#location" class="hover:text-luz-champagne transition" data-i18n="navLoc">Location & Reviews</a>
+      <nav class="hidden md:flex items-center gap-7 text-xs text-zinc-400">
+        <a href="#treatments" class="hover:text-white transition">Treatments & Pricing</a>
+        <a href="#about" class="hover:text-white transition">The Studio</a>
+        <a href="#location" class="hover:text-white transition">Location & Reviews</a>
       </nav>
 
-      <div class="flex items-center gap-2.5 sm:gap-3">
-        <div class="inline-flex items-center bg-luz-surface border border-white/15 rounded-full p-0.5 text-[11px] font-semibold">
-          <button type="button" id="btnEn" onclick="setLang('en')" class="px-2.5 py-1 rounded-full bg-luz-champagne text-luz-bg transition">EN</button>
-          <button type="button" id="btnPt" onclick="setLang('pt')" class="px-2.5 py-1 rounded-full text-zinc-300 hover:text-white transition">PT</button>
-        </div>
-
-        <a href="#price-list" class="champagne-btn text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] px-4 sm:px-5 py-2.5 rounded-full transition shadow-lg" data-i18n="navCta">
-          Book Session
-        </a>
-      </div>
+      <a href="#treatments" class="gold-cta text-xs font-semibold px-4 py-2 rounded-lg transition">
+        Book Session
+      </a>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero-backdrop border-b border-white/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-      <div class="lg:col-span-7 space-y-6">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-luz-champagne/10 border border-luz-champagne/30 text-[10px] sm:text-[11px] font-semibold tracking-[0.24em] uppercase text-luz-champagne">
-          <span>✦</span>
-          <span data-i18n="heroEyebrow">Private • Personalized • London, UK</span>
-        </div>
-
-        <h1 class="font-serif text-4xl sm:text-6xl font-semibold leading-[1.08] text-white">
-          <span data-i18n="heroTitle1">Luxury Laser Hair Removal</span>
-          <span class="block italic champagne-text" data-i18n="heroTitle2">Designed for Smooth, Confident Skin.</span>
-        </h1>
-
-        <p class="text-zinc-300 text-sm sm:text-base leading-relaxed max-w-xl font-light" data-i18n="heroSub">
-          Private 1-on-1 clinical laser sessions in the heart of Central London. Build your custom treatment menu below and send it straight to WhatsApp in seconds.
+  <!-- Hero -->
+  <section class="border-b border-studio-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <p class="text-xs font-medium text-studio-champagne tracking-wide">
+          Central London • 7 John Adam St, WC2N 6AA • ★ 5.0
         </p>
 
-        <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
-          <a href="#price-list" class="champagne-btn font-bold text-xs sm:text-sm uppercase tracking-[0.15em] px-7 py-4 rounded-full transition shadow-xl text-center" data-i18n="heroBtnPrimary">
-            Open Treatment Menu
-          </a>
-          <a href="https://wa.me/447411553340?text=Hi%20LUZ%20Laser%20Studio!%20I%27d%20like%20to%20book%20a%20laser%20hair%20removal%20session." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-white/5 hover:bg-white/10 border border-luz-champagne/35 text-white font-medium text-xs sm:text-sm uppercase tracking-[0.14em] px-6 py-4 rounded-full transition">
-            <span class="text-luz-champagne">✦</span>
-            <span data-i18n="heroBtnSecondary">WhatsApp Concierge</span>
-          </a>
-        </div>
+        <h1 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white leading-[1.12]">
+          Private laser hair removal in Central London.
+        </h1>
 
-        <div class="pt-4 border-t border-white/10">
-          <p class="text-[10px] uppercase tracking-[0.22em] text-zinc-500 mb-3" data-i18n="highlightsLabel">Studio Highlights</p>
-          <div class="flex items-center gap-3 sm:gap-5 overflow-x-auto no-scrollbar pb-1">
-            <a href="#price-list" class="flex flex-col items-center gap-1.5 shrink-0 group">
-              <span class="w-12 h-12 rounded-full bg-luz-card border border-luz-champagne/45 flex items-center justify-center text-luz-champagne text-sm group-hover:bg-luz-champagne group-hover:text-luz-bg transition">£</span>
-              <span class="text-[10px] tracking-wider uppercase text-zinc-300" data-i18n="hlPrice">Price Menu</span>
-            </a>
-            <a href="#studio" class="flex flex-col items-center gap-1.5 shrink-0 group">
-              <span class="w-12 h-12 rounded-full bg-luz-card border border-luz-champagne/45 flex items-center justify-center text-luz-champagne text-sm group-hover:bg-luz-champagne group-hover:text-luz-bg transition">L✦</span>
-              <span class="text-[10px] tracking-wider uppercase text-zinc-300" data-i18n="hlStudio">The Studio</span>
-            </a>
-            <a href="#specialists" class="flex flex-col items-center gap-1.5 shrink-0 group">
-              <span class="w-12 h-12 rounded-full bg-luz-card border border-luz-champagne/45 flex items-center justify-center text-luz-champagne text-sm group-hover:bg-luz-champagne group-hover:text-luz-bg transition">♛</span>
-              <span class="text-[10px] tracking-wider uppercase text-zinc-300" data-i18n="hlSpec">Specialists</span>
-            </a>
-            <a href="#location" class="flex flex-col items-center gap-1.5 shrink-0 group">
-              <span class="w-12 h-12 rounded-full bg-luz-card border border-luz-champagne/45 flex items-center justify-center text-luz-champagne text-sm group-hover:bg-luz-champagne group-hover:text-luz-bg transition">⌖</span>
-              <span class="text-[10px] tracking-wider uppercase text-zinc-300" data-i18n="hlLoc">Location</span>
-            </a>
-            <a href="#google-review" class="flex flex-col items-center gap-1.5 shrink-0 group">
-              <span class="w-12 h-12 rounded-full bg-luz-card border border-luz-champagne/45 flex items-center justify-center text-luz-champagne text-sm group-hover:bg-luz-champagne group-hover:text-luz-bg transition">★</span>
-              <span class="text-[10px] tracking-wider uppercase text-zinc-300" data-i18n="hlReview">Review Us</span>
-            </a>
-          </div>
+        <p class="text-sm sm:text-base text-zinc-400 leading-relaxed max-w-xl">
+          One-on-one treatments for women and men in a calm, discreet studio near Charing Cross. Pick your areas below to see your estimate and send your booking request straight to WhatsApp.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a href="#treatments" class="gold-cta text-xs sm:text-sm font-semibold px-6 py-3 rounded-lg transition">
+            Build Your Session
+          </a>
+          <a href="https://wa.me/447411553340?text=Hi%20LUZ%20Laser%20Studio%2C%20I%27d%20like%20to%20book%20a%20laser%20session." target="_blank" rel="noopener" class="text-xs sm:text-sm font-medium text-zinc-200 hover:text-white bg-studio-panel hover:bg-studio-field border border-studio-line px-5 py-3 rounded-lg transition">
+            WhatsApp (+44 7411 553340)
+          </a>
         </div>
       </div>
 
       <div class="lg:col-span-5">
-        <div class="ribbon-card rounded-3xl border champagne-border bg-luz-card p-6 sm:p-8 shadow-2xl space-y-6">
-          <div class="relative rounded-2xl overflow-hidden border border-white/10">
-            <img
-              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80"
-              alt="LUZ Laser Studio Private Suite London"
-              class="w-full h-64 sm:h-72 object-cover opacity-85"
-            />
-            <div class="absolute inset-0 bg-gradient-to-t from-luz-bg via-luz-bg/30 to-transparent"></div>
-            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
-              <span class="px-3 py-1 rounded-full bg-luz-bg/85 border border-luz-champagne/40 text-[10px] uppercase tracking-[0.2em] text-luz-champagne font-semibold">
-                Women & Laser for Men
-              </span>
-              <span class="px-2.5 py-1 rounded-full bg-luz-bg/85 text-[11px] font-bold text-white">★ 5.0</span>
+        <div class="rounded-2xl overflow-hidden border border-studio-line bg-studio-panel">
+          <img
+            src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80"
+            alt="LUZ Laser Studio treatment room in London"
+            class="w-full h-64 sm:h-72 object-cover"
+          />
+          <div class="p-5 flex items-center justify-between gap-4 border-t border-studio-line text-xs">
+            <div>
+              <p class="font-semibold text-white">Private 1-on-1 Sessions</p>
+              <p class="text-zinc-400 mt-0.5">Tue – Sat from 11:30 AM • Women & Men</p>
             </div>
-          </div>
-
-          <div class="space-y-2.5">
-            <p class="text-[10px] uppercase tracking-[0.25em] text-luz-champagne font-semibold" data-i18n="cardEyebrow">Bespoke Laser Care</p>
-            <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-white leading-snug" data-i18n="cardHeading">
-              "You Need Laser" — Precision Comfort for Every Skin Tone.
-            </h2>
-            <p class="text-xs text-zinc-400 leading-relaxed" data-i18n="cardBody">
-              From facial contouring and beard line definition to full-body smooth results, every session is tailored in a calm, discreet environment.
-            </p>
-          </div>
-
-          <div class="grid grid-cols-2 gap-3 pt-1">
-            <div class="bg-luz-surface/80 border border-white/10 rounded-2xl p-3.5">
-              <span class="block text-luz-champagne font-serif text-xl font-bold">3+ Areas</span>
-              <span class="text-[11px] text-zinc-400" data-i18n="cardStat1">Multi-area package discount</span>
-            </div>
-            <div class="bg-luz-surface/80 border border-white/10 rounded-2xl p-3.5">
-              <span class="block text-white font-serif text-xl font-bold">WC2N 6AA</span>
-              <span class="text-[11px] text-zinc-400" data-i18n="cardStat2">Charing Cross / Strand</span>
-            </div>
+            <span class="text-studio-champagne font-semibold shrink-0">3+ Areas Discount</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Interactive Treatment Menu & WhatsApp Booking Builder -->
-  <section id="price-list" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-14 space-y-3">
-      <span class="text-[11px] font-semibold uppercase tracking-[0.28em] text-luz-champagne" data-i18n="priceEyebrow">Interactive Treatment Menu • Per Session</span>
-      <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-white" data-i18n="priceHeading">
-        Build Your Session & Send to WhatsApp
-      </h2>
-      <p class="text-zinc-400 text-xs sm:text-sm leading-relaxed" data-i18n="priceSub">
-        Tap the areas you want below, complete your quick details on the right, and open WhatsApp with your full request already prepared. Combine <strong class="text-luz-champagne">3 or more areas</strong> for multi-area savings.
+  <!-- Treatments Menu + WhatsApp Summary -->
+  <section id="treatments" class="py-14 sm:py-20 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+      <div>
+        <p class="text-xs font-medium text-studio-champagne">Price List • Per Session</p>
+        <h2 class="text-2xl sm:text-3xl font-semibold text-white mt-1">Select areas to book via WhatsApp</h2>
+      </div>
+      <p class="text-xs text-zinc-400">
+        Discounts available when booking 3 or more areas.
       </p>
     </div>
 
     <div class="grid lg:grid-cols-12 gap-8 items-start">
-      <!-- Left: Filter Bar + 27 Official Treatments -->
-      <div class="lg:col-span-7 space-y-5">
-        <div class="bg-luz-card border border-white/10 rounded-2xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
-            <button type="button" onclick="setCategory('all', this)" class="cat-pill px-3.5 py-1.5 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-luz-champagne text-luz-bg whitespace-nowrap" data-i18n="tabAll">All (27)</button>
-            <button type="button" onclick="setCategory('face', this)" class="cat-pill px-3.5 py-1.5 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-luz-surface text-zinc-300 hover:text-white whitespace-nowrap" data-i18n="tabFace">Face & Beard</button>
-            <button type="button" onclick="setCategory('upper', this)" class="cat-pill px-3.5 py-1.5 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-luz-surface text-zinc-300 hover:text-white whitespace-nowrap" data-i18n="tabUpper">Upper Body</button>
-            <button type="button" onclick="setCategory('lower', this)" class="cat-pill px-3.5 py-1.5 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-luz-surface text-zinc-300 hover:text-white whitespace-nowrap" data-i18n="tabLower">Legs & Intimate</button>
-            <button type="button" onclick="setCategory('vip', this)" class="cat-pill px-3.5 py-1.5 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-luz-surface text-zinc-300 hover:text-white whitespace-nowrap" data-i18n="tabVip">Full Body</button>
+      <!-- Left: Filter & Areas -->
+      <div class="lg:col-span-7 space-y-4">
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" onclick="setCat('all', this)" class="filter-tab px-3 py-1.5 rounded-lg text-xs font-medium gold-cta">All</button>
+            <button type="button" onclick="setCat('face', this)" class="filter-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-studio-panel text-zinc-300 hover:text-white border border-studio-line">Face & Beard</button>
+            <button type="button" onclick="setCat('upper', this)" class="filter-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-studio-panel text-zinc-300 hover:text-white border border-studio-line">Upper Body</button>
+            <button type="button" onclick="setCat('lower', this)" class="filter-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-studio-panel text-zinc-300 hover:text-white border border-studio-line">Legs & Intimate</button>
+            <button type="button" onclick="setCat('full', this)" class="filter-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-studio-panel text-zinc-300 hover:text-white border border-studio-line">Full Body</button>
           </div>
-
           <input
             type="text"
-            id="searchInput"
-            oninput="renderAreas()"
-            placeholder="Search treatment..."
-            class="bg-luz-surface border border-white/10 rounded-xl px-3.5 py-2 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-luz-champagne sm:w-48"
+            id="searchArea"
+            oninput="renderList()"
+            placeholder="Filter area..."
+            class="sm:ml-auto bg-studio-panel border border-studio-line rounded-lg px-3 py-1.5 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-studio-gold"
           />
         </div>
 
-        <div id="areasContainer" class="grid sm:grid-cols-2 gap-3"></div>
-
-        <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] text-zinc-500 pt-1">
-          <span data-i18n="footnote1">* Prices per single session. Discounts available from 3 areas.</span>
-          <button type="button" onclick="clearSelection()" id="clearBtn" class="hidden text-luz-champagne hover:underline font-medium" data-i18n="clearAll">Clear selection</button>
-        </div>
+        <div id="areaGrid" class="grid sm:grid-cols-2 gap-2.5"></div>
       </div>
 
-      <!-- Right: Quick Booking Form + Live Summary -->
-      <div class="lg:col-span-5 lg:sticky lg:top-24">
-        <div class="ribbon-card bg-luz-card border champagne-border rounded-3xl p-6 sm:p-7 shadow-2xl space-y-5">
-          <div class="flex items-center justify-between border-b border-white/10 pb-4">
-            <div>
-              <span class="text-[10px] font-semibold uppercase tracking-[0.24em] text-luz-champagne" data-i18n="sumEyebrow">Direct WhatsApp Menu</span>
-              <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-white mt-0.5" data-i18n="sumTitle">Your Session Request</h3>
+      <!-- Right: WhatsApp Request Card -->
+      <div class="lg:col-span-5 lg:sticky lg:top-20">
+        <div class="rounded-2xl bg-studio-panel border border-studio-line p-5 sm:p-6 space-y-5">
+          <div class="flex items-center justify-between border-b border-studio-line pb-3.5">
+            <h3 class="text-base font-semibold text-white">Your Session Summary</h3>
+            <span id="areaBadge" class="text-xs font-medium text-studio-champagne">0 selected</span>
+          </div>
+
+          <div id="selectedBox" class="min-h-[72px] max-h-48 overflow-y-auto space-y-1.5 text-xs">
+            <p class="text-zinc-500 py-4 text-center">No areas selected yet.</p>
+          </div>
+
+          <div id="multiNotice" class="rounded-xl bg-studio-field border border-studio-line px-3.5 py-2.5 text-xs text-zinc-300 flex items-center justify-between">
+            <span id="multiText">Select 3+ areas for multi-area discount</span>
+            <span id="multiProgress" class="font-semibold text-studio-champagne">0/3</span>
+          </div>
+
+          <div class="border-t border-studio-line pt-3.5 space-y-1.5">
+            <div class="flex justify-between text-xs text-zinc-400">
+              <span>Single-session total</span>
+              <span id="subtotalVal">£0</span>
             </div>
-            <span id="countBadge" class="px-3 py-1 rounded-full bg-luz-surface border border-luz-champagne/35 text-xs font-semibold text-luz-champagne">
-              0 areas
-            </span>
-          </div>
-
-          <!-- Selected Areas List -->
-          <div id="selectedItemsBox" class="min-h-[76px] max-h-48 overflow-y-auto space-y-2 text-xs pr-1">
-            <p class="text-zinc-500 italic py-5 text-center" data-i18n="emptyState">
-              Tap one or more areas on the menu to build your WhatsApp booking.
-            </p>
-          </div>
-
-          <!-- 3+ Areas Discount Indicator -->
-          <div id="discountBox" class="rounded-2xl p-3.5 bg-luz-surface border border-white/10 text-xs flex items-center justify-between gap-3">
-            <span id="discountMsg" class="text-zinc-300" data-i18n="discountPrompt">
-              Add 3+ areas to unlock multi-area package discount.
-            </span>
-            <span id="discountCounter" class="text-luz-champagne font-bold shrink-0">0 / 3</span>
-          </div>
-
-          <!-- Price Breakdown -->
-          <div class="border-t border-white/10 pt-4 space-y-1.5">
-            <div class="flex items-center justify-between text-xs text-zinc-400">
-              <span data-i18n="singleTotalLbl">Single-Session Subtotal</span>
-              <span id="subtotalText">£0</span>
-            </div>
-            <div id="savingsRow" class="hidden flex items-center justify-between text-xs text-emerald-400 font-semibold">
-              <span data-i18n="savingsLbl">Multi-Area Package Advantage (15% Est.)</span>
-              <span id="savingsText">-£0</span>
+            <div id="discountLine" class="hidden flex justify-between text-xs text-emerald-400 font-medium">
+              <span>3+ areas package savings (est. 15%)</span>
+              <span id="discountVal">-£0</span>
             </div>
             <div class="flex items-baseline justify-between pt-1">
-              <span class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-white" data-i18n="finalTotalLbl">Estimated Session</span>
-              <span id="finalTotalText" class="font-serif text-3xl sm:text-4xl font-bold champagne-text">£0</span>
+              <span class="text-sm font-semibold text-white">Estimated Total</span>
+              <span id="totalVal" class="text-2xl font-semibold text-studio-champagne">£0</span>
             </div>
           </div>
 
-          <!-- Quick Fill Inputs Before Sending to WhatsApp -->
           <div class="space-y-3 pt-1">
             <div>
-              <label class="block text-[10px] uppercase tracking-wider text-zinc-400 mb-1" data-i18n="lblName">Your Name (Optional)</label>
+              <label class="block text-[11px] text-zinc-400 mb-1">Your name (optional)</label>
               <input
                 type="text"
-                id="clientNameInput"
-                placeholder="e.g. Camila / Daniel"
-                class="w-full bg-luz-surface border border-white/15 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-luz-champagne"
+                id="guestName"
+                placeholder="Your name"
+                class="w-full bg-studio-field border border-studio-line rounded-lg px-3 py-2 text-xs text-white placeholder-zinc-500 focus:outline-none focus:border-studio-gold"
               />
             </div>
 
-            <div class="grid grid-cols-2 gap-3">
+            <div class="grid grid-cols-2 gap-2.5">
               <div>
-                <label class="block text-[10px] uppercase tracking-wider text-zinc-400 mb-1" data-i18n="lblProfile">Treatment For</label>
-                <select id="profileSelect" class="w-full bg-luz-surface border border-white/15 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-luz-champagne">
+                <label class="block text-[11px] text-zinc-400 mb-1">Client</label>
+                <select id="clientKind" class="w-full bg-studio-field border border-studio-line rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-studio-gold">
                   <option value="Women">Women</option>
-                  <option value="Laser for Men">Laser for Men</option>
+                  <option value="Men">Men</option>
                 </select>
               </div>
               <div>
-                <label class="block text-[10px] uppercase tracking-wider text-zinc-400 mb-1" data-i18n="lblDay">Preferred Day</label>
-                <select id="daySelect" class="w-full bg-luz-surface border border-white/15 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-luz-champagne">
-                  <option value="Next Available">Next Available</option>
-                  <option value="Tuesday – Thursday">Tue – Thu</option>
-                  <option value="Friday – Saturday">Fri – Sat</option>
+                <label class="block text-[11px] text-zinc-400 mb-1">Preferred day</label>
+                <select id="dayPref" class="w-full bg-studio-field border border-studio-line rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-studio-gold">
+                  <option value="Next available">Next available</option>
+                  <option value="Tue – Thu">Tue – Thu</option>
+                  <option value="Fri – Sat">Fri – Sat</option>
                 </select>
               </div>
             </div>
           </div>
 
-          <!-- Primary WhatsApp Booking Button -->
-          <button type="button" onclick="sendBookingWhatsApp()" class="w-full champagne-btn font-bold text-xs sm:text-sm uppercase tracking-[0.15em] py-4 px-5 rounded-full transition shadow-xl flex items-center justify-center gap-2.5">
-            <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-            <span data-i18n="ctaBookWa">Send Menu to WhatsApp</span>
+          <button type="button" onclick="openWhatsAppBooking()" class="w-full gold-cta text-xs sm:text-sm font-semibold py-3.5 px-4 rounded-lg transition">
+            Send Request on WhatsApp
           </button>
-
-          <p class="text-[11px] text-center text-zinc-400" data-i18n="bilingualHint">
-            Direct reply from our London team • English & Português
-          </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- The Studio & Specialists -->
-  <section id="studio" class="py-16 sm:py-24 bg-[#0B0B0F] border-y border-white/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      <div class="max-w-2xl space-y-3">
-        <span class="text-[11px] font-semibold uppercase tracking-[0.26em] text-luz-champagne" data-i18n="studioEyebrow">The Studio & Specialists</span>
-        <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-white" data-i18n="studioTitle">
-          Private Luxury Meets Clinical Precision.
-        </h2>
+  <!-- About & Studio Details -->
+  <section id="about" class="py-14 sm:py-20 bg-studio-panel border-y border-studio-line">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-3 gap-6">
+      <div class="rounded-xl bg-studio-bg border border-studio-line p-6 space-y-2">
+        <h3 class="text-sm font-semibold text-white">Private & Discreet</h3>
+        <p class="text-xs text-zinc-400 leading-relaxed">
+          Every appointment takes place in a quiet, private suite at Adam House in Central London with no shared waiting areas.
+        </p>
       </div>
-
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-luz-card border border-white/10 rounded-3xl p-7 space-y-3">
-          <span class="inline-flex w-11 h-11 rounded-2xl bg-luz-champagne/10 border border-luz-champagne/30 items-center justify-center text-luz-champagne text-base">✦</span>
-          <h3 class="font-serif text-2xl font-semibold text-white" data-i18n="feat1Title">100% Private Suite</h3>
-          <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed font-light" data-i18n="feat1Desc">
-            Located inside Adam House in Central London, every session is strictly one-on-one for complete privacy, discretion, and relaxation.
-          </p>
-        </div>
-
-        <div class="bg-luz-card border border-white/10 rounded-3xl p-7 space-y-3">
-          <span class="inline-flex w-11 h-11 rounded-2xl bg-luz-champagne/10 border border-luz-champagne/30 items-center justify-center text-luz-champagne text-base">◈</span>
-          <h3 class="font-serif text-2xl font-semibold text-white" data-i18n="feat2Title">Advanced Cooling Laser</h3>
-          <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed font-light" data-i18n="feat2Desc">
-            Medical-grade laser technology with integrated cooling tip for fast, comfortable sessions across all skin tones and hair textures.
-          </p>
-        </div>
-
-        <div id="specialists" class="bg-luz-card border border-white/10 rounded-3xl p-7 space-y-3">
-          <span class="inline-flex w-11 h-11 rounded-2xl bg-luz-champagne/10 border border-luz-champagne/30 items-center justify-center text-luz-champagne text-base">♛</span>
-          <h3 class="font-serif text-2xl font-semibold text-white" data-i18n="feat3Title">Dedicated Specialists</h3>
-          <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed font-light" data-i18n="feat3Desc">
-            Led by founder Paulo and certified laser practitioners specializing in both women’s treatments and Laser for Men (beard line, chest, back & intimate).
-          </p>
-        </div>
+      <div class="rounded-xl bg-studio-bg border border-studio-line p-6 space-y-2">
+        <h3 class="text-sm font-semibold text-white">Cooling Laser Technology</h3>
+        <p class="text-xs text-zinc-400 leading-relaxed">
+          Equipped with active cooling to keep treatments comfortable and effective across different skin tones and hair types.
+        </p>
+      </div>
+      <div class="rounded-xl bg-studio-bg border border-studio-line p-6 space-y-2">
+        <h3 class="text-sm font-semibold text-white">Tailored Care</h3>
+        <p class="text-xs text-zinc-400 leading-relaxed">
+          Individual protocols for women and men — covering face, beard line, body, and intimate areas with experienced specialists.
+        </p>
       </div>
     </div>
   </section>
 
-  <!-- Location + Google Review Shortcut + Footer -->
-  <footer id="location" class="pt-16 pb-28 sm:pb-16 bg-luz-bg">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-      <div class="grid lg:grid-cols-12 gap-6 items-stretch">
-        <!-- Location & Directions Card -->
-        <div class="lg:col-span-7 ribbon-card bg-luz-card border champagne-border rounded-3xl p-7 sm:p-9 flex flex-col justify-between space-y-6">
-          <div class="space-y-3">
-            <span class="text-[11px] font-semibold uppercase tracking-[0.25em] text-luz-champagne" data-i18n="locTag">Central London Location</span>
-            <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-white">Adam House, 7 John Adam St</h3>
-            <p class="text-xs sm:text-sm text-zinc-300">London WC2N 6AA, United Kingdom • Near Charing Cross, Embankment & Strand stations</p>
-            <div class="flex flex-wrap gap-x-5 gap-y-1.5 pt-2 text-xs text-zinc-400">
-              <span><strong class="text-white" data-i18n="hoursLbl">Hours:</strong> Tue – Sat from 11:30 AM</span>
-              <span><strong class="text-white">WhatsApp:</strong> +44 7411 553340</span>
-            </div>
+  <!-- Location, Google Review Shortcut & Footer -->
+  <footer id="location" class="py-14 sm:py-16 bg-studio-bg">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
+      <div class="grid md:grid-cols-12 gap-6">
+        <div class="md:col-span-7 rounded-2xl bg-studio-panel border border-studio-line p-6 sm:p-8 flex flex-col justify-between space-y-5">
+          <div class="space-y-1.5">
+            <p class="text-xs font-medium text-studio-champagne">Location</p>
+            <h3 class="text-xl sm:text-2xl font-semibold text-white">Adam House, 7 John Adam St</h3>
+            <p class="text-xs sm:text-sm text-zinc-400">London WC2N 6AA • Near Charing Cross & Embankment</p>
+            <p class="text-xs text-zinc-500 pt-1">Open Tue – Sat from 11:30 AM • WhatsApp: +44 7411 553340</p>
           </div>
-
-          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+          <div class="flex flex-wrap gap-3">
             <a
               href="https://www.google.com/maps/search/?api=1&query=LUZ+Laser+Studio+Adam+House+7+John+Adam+St+London+WC2N+6AA"
               target="_blank"
               rel="noopener"
-              class="champagne-btn font-bold text-xs uppercase tracking-[0.15em] px-6 py-3.5 rounded-full text-center transition shadow-lg"
-              data-i18n="mapsBtn"
+              class="gold-cta text-xs font-semibold px-4 py-2.5 rounded-lg transition"
             >
-              Open Google Maps & Directions
+              Open in Google Maps
             </a>
             <a
-              href="https://wa.me/447411553340?text=Hi%20LUZ%20Laser%20Studio!%20I%27d%20like%20directions%20or%20to%20book%20a%20session."
+              href="https://instagram.com/luz.laser.studio"
               target="_blank"
               rel="noopener"
-              class="bg-luz-surface hover:bg-white/10 border border-white/15 text-white font-medium text-xs uppercase tracking-[0.14em] px-5 py-3.5 rounded-full text-center transition"
-              data-i18n="footerWa"
+              class="text-xs font-medium text-zinc-300 hover:text-white bg-studio-field border border-studio-line px-4 py-2.5 rounded-lg transition"
             >
-              WhatsApp (+44 7411 553340)
+              @luz.laser.studio
             </a>
           </div>
         </div>
 
-        <!-- Google Review Shortcut Card -->
-        <div id="google-review" class="lg:col-span-5 bg-luz-card border border-luz-champagne/30 rounded-3xl p-7 sm:p-9 flex flex-col justify-between space-y-6">
-          <div class="space-y-3">
-            <div class="inline-flex items-center gap-1.5 text-luz-champagne text-sm">
-              <span>★★★★★</span>
-              <span class="text-xs font-bold text-white ml-1">5.0</span>
-            </div>
-            <span class="block text-[10px] font-semibold uppercase tracking-[0.24em] text-luz-champagne" data-i18n="revEyebrow">Google Reviews</span>
-            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-white" data-i18n="revTitle">
-              Visited LUZ Laser Studio?
-            </h3>
-            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed font-light" data-i18n="revDesc">
-              Your feedback helps other clients in London discover our private studio and book with confidence.
+        <div class="md:col-span-5 rounded-2xl bg-studio-panel border border-studio-line p-6 sm:p-8 flex flex-col justify-between space-y-5">
+          <div class="space-y-1.5">
+            <p class="text-xs font-medium text-studio-champagne">★ 5.0 on Google</p>
+            <h3 class="text-xl font-semibold text-white">Leave a Google Review</h3>
+            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+              Had a session at LUZ Laser Studio? Share your experience on Google to help others find the studio.
             </p>
           </div>
-
-          <div class="space-y-3 pt-2">
-            <a
-              href="https://search.google.com/local/writereview?placeid=ChIJ0e6d490x2E0R4983d0I4m10"
-              target="_blank"
-              rel="noopener"
-              class="w-full inline-flex items-center justify-center gap-2 bg-luz-surface hover:bg-luz-champagne hover:text-luz-bg border border-luz-champagne/45 text-luz-champagne font-bold text-xs uppercase tracking-[0.15em] px-6 py-4 rounded-full transition"
-              data-i18n="reviewBtn"
-            >
-              <span>★</span>
-              <span data-i18n="reviewBtnText">Leave a Google Review</span>
-            </a>
-            <a href="https://instagram.com/luz.laser.studio" target="_blank" rel="noopener" class="block text-center text-xs text-zinc-400 hover:text-white transition">
-              @luz.laser.studio on Instagram
-            </a>
-          </div>
+          <a
+            href="https://search.google.com/local/writereview?placeid=ChIJ0e6d490x2E0R4983d0I4m10"
+            target="_blank"
+            rel="noopener"
+            class="w-full text-center text-xs font-semibold text-white hover:text-studio-champagne bg-studio-field border border-studio-line py-3 px-4 rounded-lg transition"
+          >
+            Write a Review on Google
+          </a>
         </div>
       </div>
 
-      <div class="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500 border-t border-white/10 pt-6">
-        <p>© 2026 LUZ Laser Studio London. All rights reserved.</p>
-        <p>Web Experience crafted by <span class="text-zinc-300 font-semibold">Jardeson Magalhães</span></p>
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-zinc-500 border-t border-studio-line pt-6">
+        <p>© 2026 LUZ Laser Studio London</p>
+        <p>Built by Jardeson Magalhães</p>
       </div>
     </div>
   </footer>
 
-  <!-- Mobile Sticky Bottom Checkout Bar -->
-  <div id="mobileStickyBar" class="fixed bottom-0 inset-x-0 z-50 lg:hidden hidden bg-luz-card/95 backdrop-blur-md border-t border-luz-champagne/40 px-4 py-3 shadow-2xl">
-    <div class="max-w-lg mx-auto flex items-center justify-between gap-3">
-      <div>
-        <span id="mobileBarCount" class="block text-[10px] uppercase tracking-wider text-luz-champagne font-semibold">0 areas selected</span>
-        <span id="mobileBarTotal" class="font-serif text-2xl font-bold text-white">£0</span>
-      </div>
-      <button type="button" onclick="sendBookingWhatsApp()" class="champagne-btn font-bold text-xs uppercase tracking-[0.14em] px-5 py-3 rounded-full shadow-lg">
-        WhatsApp »
-      </button>
-    </div>
-  </div>
-
-  <!-- Desktop Floating WhatsApp Button -->
-  <a href="https://wa.me/447411553340?text=Hi%20LUZ%20Laser%20Studio!%20I%27d%20like%20to%20book%20a%20laser%20session." target="_blank" rel="noopener" aria-label="WhatsApp LUZ Laser Studio" class="hidden lg:flex fixed bottom-6 right-6 z-50 champagne-btn px-5 py-3.5 rounded-full shadow-2xl transition transform hover:scale-105 items-center gap-2 font-bold text-xs uppercase tracking-[0.14em]">
-    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-    <span data-i18n="floatWa">Book on WhatsApp</span>
-  </a>
-
   <script>
-    const treatments = [
-      { id: 'upper_lip', en: 'Upper Lip', pt: 'Buço', price: 25, cat: 'face' },
-      { id: 'chin', en: 'Chin', pt: 'Queixo', price: 30, cat: 'face' },
-      { id: 'nipples', en: 'Nipples', pt: 'Mamilos', price: 30, cat: 'upper' },
-      { id: 'cheeks', en: 'Cheeks', pt: 'Bochechas', price: 35, cat: 'face' },
-      { id: 'neck', en: 'Neck', pt: 'Pescoço', price: 40, cat: 'face' },
-      { id: 'feet_toes', en: 'Feet and Toes', pt: 'Pés', price: 40, cat: 'lower' },
-      { id: 'hands_fingers', en: 'Hands and Fingers', pt: 'Mãos', price: 40, cat: 'upper' },
-      { id: 'armpits', en: 'Armpits', pt: 'Axilas', price: 50, cat: 'upper' },
-      { id: 'genital', en: 'Genital', pt: 'Genital', price: 50, cat: 'lower' },
-      { id: 'lower_back', en: 'Lower Back', pt: 'Lombar', price: 50, cat: 'upper' },
-      { id: 'perianal', en: 'Perianal', pt: 'Perianal', price: 50, cat: 'lower' },
-      { id: 'beard_line', en: 'Beard Line', pt: 'Contorno da Barba', price: 60, cat: 'face' },
-      { id: 'chest', en: 'Chest', pt: 'Peito', price: 70, cat: 'upper' },
-      { id: 'half_arms', en: 'Half Arms', pt: 'Meio Braço', price: 70, cat: 'upper' },
-      { id: 'shoulder', en: 'Shoulder', pt: 'Ombros', price: 70, cat: 'upper' },
-      { id: 'stomach', en: 'Stomach', pt: 'Barriga', price: 70, cat: 'upper' },
-      { id: 'buttocks_perianal', en: 'Buttocks and Perianal', pt: 'Bumbum e Perianal', price: 85, cat: 'lower' },
-      { id: 'full_face_neck', en: 'Full Face and Neck', pt: 'Rosto Completo e Pescoço', price: 85, cat: 'face' },
-      { id: 'upper_back', en: 'Upper Back', pt: 'Meia Costa', price: 90, cat: 'upper' },
-      { id: 'bikini_hollywood', en: 'Bikini / Hollywood', pt: 'Biquíni Hollywood', price: 100, cat: 'lower' },
-      { id: 'half_legs', en: 'Half Legs', pt: 'Meia Perna', price: 100, cat: 'lower' },
-      { id: 'full_arms', en: 'Full Arms', pt: 'Braços Completos', price: 110, cat: 'upper' },
-      { id: 'man_intimate', en: 'Man Intimate', pt: 'Áreas Íntimas Masculinas', price: 115, cat: 'lower' },
-      { id: 'chest_stomach', en: 'Chest and Stomach', pt: 'Peito e Barriga', price: 120, cat: 'upper' },
-      { id: 'full_back_shoulder', en: 'Full Back and Shoulder', pt: 'Costas Completas e Ombros', price: 130, cat: 'upper' },
-      { id: 'full_legs', en: 'Full Legs', pt: 'Pernas Completas', price: 180, cat: 'lower' },
-      { id: 'full_body', en: 'Full Body', pt: 'Corpo Completo', price: 420, cat: 'vip' }
+    const services = [
+      { id: 'upper_lip', name: 'Upper Lip', price: 25, cat: 'face' },
+      { id: 'chin', name: 'Chin', price: 30, cat: 'face' },
+      { id: 'nipples', name: 'Nipples', price: 30, cat: 'upper' },
+      { id: 'cheeks', name: 'Cheeks', price: 35, cat: 'face' },
+      { id: 'neck', name: 'Neck', price: 40, cat: 'face' },
+      { id: 'feet_toes', name: 'Feet and Toes', price: 40, cat: 'lower' },
+      { id: 'hands_fingers', name: 'Hands and Fingers', price: 40, cat: 'upper' },
+      { id: 'armpits', name: 'Armpits', price: 50, cat: 'upper' },
+      { id: 'genital', name: 'Genital', price: 50, cat: 'lower' },
+      { id: 'lower_back', name: 'Lower Back', price: 50, cat: 'upper' },
+      { id: 'perianal', name: 'Perianal', price: 50, cat: 'lower' },
+      { id: 'beard_line', name: 'Beard Line', price: 60, cat: 'face' },
+      { id: 'chest', name: 'Chest', price: 70, cat: 'upper' },
+      { id: 'half_arms', name: 'Half Arms', price: 70, cat: 'upper' },
+      { id: 'shoulder', name: 'Shoulder', price: 70, cat: 'upper' },
+      { id: 'stomach', name: 'Stomach', price: 70, cat: 'upper' },
+      { id: 'buttocks_perianal', name: 'Buttocks and Perianal', price: 85, cat: 'lower' },
+      { id: 'full_face_neck', name: 'Full Face and Neck', price: 85, cat: 'face' },
+      { id: 'upper_back', name: 'Upper Back', price: 90, cat: 'upper' },
+      { id: 'bikini_hollywood', name: 'Bikini / Hollywood', price: 100, cat: 'lower' },
+      { id: 'half_legs', name: 'Half Legs', price: 100, cat: 'lower' },
+      { id: 'full_arms', name: 'Full Arms', price: 110, cat: 'upper' },
+      { id: 'man_intimate', name: 'Man Intimate', price: 115, cat: 'lower' },
+      { id: 'chest_stomach', name: 'Chest and Stomach', price: 120, cat: 'upper' },
+      { id: 'full_back_shoulder', name: 'Full Back and Shoulder', price: 130, cat: 'upper' },
+      { id: 'full_legs', name: 'Full Legs', price: 180, cat: 'lower' },
+      { id: 'full_body', name: 'Full Body', price: 420, cat: 'full' }
     ];
 
-    const copy = {
-      en: {
-        topHours: 'Tue – Sat from 11:30 AM',
-        navPrices: 'Price List',
-        navStudio: 'The Studio',
-        navSpec: 'Specialists',
-        navLoc: 'Location & Reviews',
-        navCta: 'Book Session',
-        heroEyebrow: 'Private • Personalized • London, UK',
-        heroTitle1: 'Luxury Laser Hair Removal',
-        heroTitle2: 'Designed for Smooth, Confident Skin.',
-        heroSub: 'Private 1-on-1 clinical laser sessions in the heart of Central London. Build your custom treatment menu below and send it straight to WhatsApp in seconds.',
-        heroBtnPrimary: 'Open Treatment Menu',
-        heroBtnSecondary: 'WhatsApp Concierge',
-        highlightsLabel: 'Studio Highlights',
-        hlPrice: 'Price Menu',
-        hlStudio: 'The Studio',
-        hlSpec: 'Specialists',
-        hlLoc: 'Location',
-        hlReview: 'Review Us',
-        cardEyebrow: 'Bespoke Laser Care',
-        cardHeading: '"You Need Laser" — Precision Comfort for Every Skin Tone.',
-        cardBody: 'From facial contouring and beard line definition to full-body smooth results, every session is tailored in a calm, discreet environment.',
-        cardStat1: 'Multi-area package discount',
-        cardStat2: 'Charing Cross / Strand',
-        priceEyebrow: 'Interactive Treatment Menu • Per Session',
-        priceHeading: 'Build Your Session & Send to WhatsApp',
-        priceSub: 'Tap the areas you want below, complete your quick details on the right, and open WhatsApp with your full request already prepared. Combine 3 or more areas for multi-area savings.',
-        tabAll: 'All (27)',
-        tabFace: 'Face & Beard',
-        tabUpper: 'Upper Body',
-        tabLower: 'Legs & Intimate',
-        tabVip: 'Full Body',
-        footnote1: '* Prices per single session. Discounts available from 3 areas.',
-        clearAll: 'Clear selection',
-        sumEyebrow: 'Direct WhatsApp Menu',
-        sumTitle: 'Your Session Request',
-        emptyState: 'Tap one or more areas on the menu to build your WhatsApp booking.',
-        discountPrompt: 'Add 3+ areas to unlock multi-area package discount.',
-        singleTotalLbl: 'Single-Session Subtotal',
-        savingsLbl: 'Multi-Area Package Advantage (15% Est.)',
-        finalTotalLbl: 'Estimated Session',
-        lblName: 'Your Name (Optional)',
-        lblProfile: 'Treatment For',
-        lblDay: 'Preferred Day',
-        ctaBookWa: 'Send Menu to WhatsApp',
-        bilingualHint: 'Direct reply from our London team • English & Português',
-        studioEyebrow: 'The Studio & Specialists',
-        studioTitle: 'Private Luxury Meets Clinical Precision.',
-        feat1Title: '100% Private Suite',
-        feat1Desc: 'Located inside Adam House in Central London, every session is strictly one-on-one for complete privacy, discretion, and relaxation.',
-        feat2Title: 'Advanced Cooling Laser',
-        feat2Desc: 'Medical-grade laser technology with integrated cooling tip for fast, comfortable sessions across all skin tones and hair textures.',
-        feat3Title: 'Dedicated Specialists',
-        feat3Desc: 'Led by founder Paulo and certified laser practitioners specializing in both women’s treatments and Laser for Men (beard line, chest, back & intimate).',
-        locTag: 'Central London Location',
-        hoursLbl: 'Hours:',
-        mapsBtn: 'Open Google Maps & Directions',
-        footerWa: 'WhatsApp (+44 7411 553340)',
-        revEyebrow: 'Google Reviews',
-        revTitle: 'Visited LUZ Laser Studio?',
-        revDesc: 'Your feedback helps other clients in London discover our private studio and book with confidence.',
-        reviewBtnText: 'Leave a Google Review',
-        floatWa: 'Book on WhatsApp',
-        searchPh: 'Search treatment...',
-        namePh: 'e.g. Camila / Daniel'
-      },
-      pt: {
-        topHours: 'Ter – Sáb a partir das 11:30',
-        navPrices: 'Cardápio',
-        navStudio: 'O Estúdio',
-        navSpec: 'Especialistas',
-        navLoc: 'Local e Avaliações',
-        navCta: 'Agendar Sessão',
-        heroEyebrow: 'Privativo • Personalizado • Londres, UK',
-        heroTitle1: 'Depilação a Laser de Alto Padrão',
-        heroTitle2: 'Feita para uma Pele Lisa e Confiante.',
-        heroSub: 'Sessões exclusivas e 100% privativas no centro de Londres. Monte seu cardápio de áreas abaixo e envie pronto direto para o WhatsApp.',
-        heroBtnPrimary: 'Abrir Cardápio de Áreas',
-        heroBtnSecondary: 'Falar no WhatsApp',
-        highlightsLabel: 'Destaques do Estúdio',
-        hlPrice: 'Cardápio',
-        hlStudio: 'O Estúdio',
-        hlSpec: 'Especialistas',
-        hlLoc: 'Localização',
-        hlReview: 'Avaliar',
-        cardEyebrow: 'Cuidado Sob Medida',
-        cardHeading: '"You Need Laser" — Precisão e Conforto para Todos os Tons de Pele.',
-        cardBody: 'Do contorno facial e barba ao corpo completo, cada sessão é realizada em sala reservada com máxima discrição.',
-        cardStat1: 'Desconto a partir de 3 áreas',
-        cardStat2: 'Charing Cross / Strand',
-        priceEyebrow: 'Cardápio Interativo • Preços por Sessão',
-        priceHeading: 'Monte Sua Sessão e Envie no WhatsApp',
-        priceSub: 'Toque nas áreas desejadas ao lado, preencha os dados rápidos e abra o WhatsApp com tudo montado. A partir de 3 áreas, o desconto de pacote é ativado.',
-        tabAll: 'Todas (27)',
-        tabFace: 'Rosto e Barba',
-        tabUpper: 'Tronco e Braços',
-        tabLower: 'Pernas e Íntimo',
-        tabVip: 'Corpo Completo',
-        footnote1: '* Preços por sessão. Descontos disponíveis a partir de três áreas.',
-        clearAll: 'Limpar seleção',
-        sumEyebrow: 'Cardápio Direto WhatsApp',
-        sumTitle: 'Seu Pedido de Sessão',
-        emptyState: 'Toque em uma ou mais áreas no cardápio para montar o envio no WhatsApp.',
-        discountPrompt: 'Selecione 3+ áreas para liberar o desconto de pacote.',
-        singleTotalLbl: 'Subtotal Avulso',
-        savingsLbl: 'Vantagem Pacote 3+ Áreas (Est. 15%)',
-        finalTotalLbl: 'Total Estimado',
-        lblName: 'Seu Nome (Opcional)',
-        lblProfile: 'Atendimento',
-        lblDay: 'Dia de Preferência',
-        ctaBookWa: 'Enviar Cardápio no WhatsApp',
-        bilingualHint: 'Atendimento direto em Londres • Português e Inglês',
-        studioEyebrow: 'O Estúdio & Especialistas',
-        studioTitle: 'Luxo Privativo com Precisão Clínica.',
-        feat1Title: 'Sala 100% Privativa',
-        feat1Desc: 'Localizado na Adam House no centro de Londres, cada horário é individual para total privacidade, discrição e conforto.',
-        feat2Title: 'Laser com Resfriamento',
-        feat2Desc: 'Tecnologia clínica com ponteira resfriada para sessões rápidas e confortáveis em todos os fototipos de pele.',
-        feat3Title: 'Especialistas Dedicados',
-        feat3Desc: 'Liderado pelo fundador Paulo e especialistas certificados em protocolos femininos e Laser for Men (barba, peito, costas e íntimo).',
-        locTag: 'Localização em Central London',
-        hoursLbl: 'Horário:',
-        mapsBtn: 'Abrir no Google Maps e Rotas',
-        footerWa: 'WhatsApp (+44 7411 553340)',
-        revEyebrow: 'Avaliações no Google',
-        revTitle: 'Já Atendeu na LUZ Laser Studio?',
-        revDesc: 'Sua avaliação ajuda outros clientes em Londres a conhecerem o estúdio e agendarem com segurança.',
-        reviewBtnText: 'Avaliar no Google',
-        floatWa: 'Agendar no WhatsApp',
-        searchPh: 'Buscar área...',
-        namePh: 'Ex.: Camila / Daniel'
-      }
-    };
+    let activeFilter = 'all';
+    const picked = new Set();
 
-    let lang = 'en';
-    let activeCat = 'all';
-    const selected = new Set();
-
-    function setLang(newLang) {
-      lang = newLang;
-      document.getElementById('btnEn').className = lang === 'en'
-        ? 'px-2.5 py-1 rounded-full bg-luz-champagne text-luz-bg transition'
-        : 'px-2.5 py-1 rounded-full text-zinc-300 hover:text-white transition';
-      document.getElementById('btnPt').className = lang === 'pt'
-        ? 'px-2.5 py-1 rounded-full bg-luz-champagne text-luz-bg transition'
-        : 'px-2.5 py-1 rounded-full text-zinc-300 hover:text-white transition';
-
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (copy[lang][key]) el.textContent = copy[lang][key];
+    function setCat(cat, btn) {
+      activeFilter = cat;
+      document.querySelectorAll('.filter-tab').forEach(el => {
+        el.className = 'filter-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-studio-panel text-zinc-300 hover:text-white border border-studio-line';
       });
-      document.getElementById('searchInput').placeholder = copy[lang].searchPh;
-      document.getElementById('clientNameInput').placeholder = copy[lang].namePh;
-
-      renderAreas();
-      updateSummary();
+      btn.className = 'filter-tab px-3 py-1.5 rounded-lg text-xs font-medium gold-cta';
+      renderList();
     }
 
-    function setCategory(cat, btn) {
-      activeCat = cat;
-      document.querySelectorAll('.cat-pill').forEach(pill => {
-        pill.className = 'cat-pill px-3.5 py-1.5 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-luz-surface text-zinc-300 hover:text-white whitespace-nowrap';
-      });
-      btn.className = 'cat-pill px-3.5 py-1.5 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-luz-champagne text-luz-bg whitespace-nowrap';
-      renderAreas();
-    }
-
-    function toggleItem(id) {
-      if (selected.has(id)) {
-        selected.delete(id);
+    function toggleService(id) {
+      if (picked.has(id)) {
+        picked.delete(id);
       } else {
-        selected.add(id);
+        picked.add(id);
       }
-      renderAreas();
-      updateSummary();
+      renderList();
+      refreshSummary();
     }
 
-    function clearSelection() {
-      selected.clear();
-      renderAreas();
-      updateSummary();
-    }
-
-    function renderAreas() {
-      const q = document.getElementById('searchInput').value.trim().toLowerCase();
-      const container = document.getElementById('areasContainer');
-
-      const filtered = treatments.filter(t => {
-        const matchCat = activeCat === 'all' || t.cat === activeCat;
-        const matchText = !q || t.en.toLowerCase().includes(q) || t.pt.toLowerCase().includes(q);
-        return matchCat && matchText;
+    function renderList() {
+      const term = document.getElementById('searchArea').value.trim().toLowerCase();
+      const grid = document.getElementById('areaGrid');
+      const items = services.filter(s => {
+        const okCat = activeFilter === 'all' || s.cat === activeFilter;
+        const okSearch = !term || s.name.toLowerCase().includes(term);
+        return okCat && okSearch;
       });
 
-      container.innerHTML = filtered.map(t => {
-        const isSel = selected.has(t.id);
-        const primaryName = lang === 'en' ? t.en : t.pt;
-        const secondaryName = lang === 'en' ? t.pt : t.en;
+      grid.innerHTML = items.map(s => {
+        const isOn = picked.has(s.id);
         return `
-          <button type="button" onclick="toggleItem('${t.id}')" class="area-card ${isSel ? 'selected' : ''} text-left p-4 rounded-2xl bg-luz-card border border-white/10 hover:border-luz-champagne/45 flex items-center justify-between gap-3">
-            <div class="flex items-center gap-3 min-w-0">
-              <span class="area-check w-5 h-5 rounded-full border border-zinc-600 flex items-center justify-center text-[11px] font-bold shrink-0">
-                ${isSel ? '✓' : ''}
-              </span>
-              <div class="truncate">
-                <span class="block text-xs sm:text-sm font-medium text-white truncate">${primaryName}</span>
-                <span class="block text-[10px] text-zinc-500 truncate mt-0.5">${secondaryName}</span>
-              </div>
-            </div>
-            <span class="font-serif text-xl font-bold text-luz-champagne shrink-0">£${t.price}</span>
+          <button type="button" onclick="toggleService('${s.id}')" class="area-btn ${isOn ? 'active' : ''} w-full text-left px-3.5 py-3 rounded-xl bg-studio-panel border border-studio-line hover:border-studio-gold/50 transition flex items-center justify-between gap-3">
+            <span class="flex items-center gap-2.5 min-w-0">
+              <span class="area-tick w-4 h-4 rounded border border-zinc-600 flex items-center justify-center text-[10px] font-bold shrink-0">${isOn ? '✓' : ''}</span>
+              <span class="text-xs sm:text-sm text-white truncate">${s.name}</span>
+            </span>
+            <span class="text-xs sm:text-sm font-semibold text-studio-champagne shrink-0">£${s.price}</span>
           </button>
         `;
       }).join('');
     }
 
-    function updateSummary() {
-      const items = treatments.filter(t => selected.has(t.id));
-      const count = items.length;
+    function refreshSummary() {
+      const chosen = services.filter(s => picked.has(s.id));
+      const count = chosen.length;
+      document.getElementById('areaBadge').textContent = `${count} ${count === 1 ? 'area' : 'areas'}`;
 
-      document.getElementById('clearBtn').classList.toggle('hidden', count === 0);
-      document.getElementById('countBadge').textContent = lang === 'en'
-        ? `${count} ${count === 1 ? 'area' : 'areas'}`
-        : `${count} ${count === 1 ? 'área' : 'áreas'}`;
-
-      const listBox = document.getElementById('selectedItemsBox');
+      const box = document.getElementById('selectedBox');
       if (count === 0) {
-        listBox.innerHTML = `<p class="text-zinc-500 italic py-5 text-center">${copy[lang].emptyState}</p>`;
+        box.innerHTML = '<p class="text-zinc-500 py-4 text-center">No areas selected yet.</p>';
       } else {
-        listBox.innerHTML = items.map(item => `
-          <div class="flex items-center justify-between bg-luz-surface/85 border border-white/10 rounded-xl px-3 py-2">
-            <span class="text-zinc-200 font-medium truncate pr-2">${lang === 'en' ? item.en : item.pt}</span>
-            <div class="flex items-center gap-2.5 shrink-0">
-              <span class="text-luz-champagne font-semibold">£${item.price}</span>
-              <button type="button" onclick="toggleItem('${item.id}')" class="text-zinc-500 hover:text-red-400 text-xs">✕</button>
-            </div>
+        box.innerHTML = chosen.map(item => `
+          <div class="flex items-center justify-between bg-studio-field border border-studio-line rounded-lg px-3 py-2">
+            <span class="text-zinc-200 truncate pr-2">${item.name}</span>
+            <span class="flex items-center gap-2 shrink-0">
+              <span class="text-studio-champagne font-medium">£${item.price}</span>
+              <button type="button" onclick="toggleService('${item.id}')" class="text-zinc-500 hover:text-zinc-300 text-xs">✕</button>
+            </span>
           </div>
         `).join('');
       }
 
-      const subtotal = items.reduce((acc, item) => acc + item.price, 0);
-      const hasDiscount = count >= 3;
-      const savings = hasDiscount ? Math.round(subtotal * 0.15) : 0;
-      const total = subtotal - savings;
+      const subtotal = chosen.reduce((acc, s) => acc + s.price, 0);
+      const qualifies = count >= 3;
+      const estSavings = qualifies ? Math.round(subtotal * 0.15) : 0;
+      const finalEst = subtotal - estSavings;
 
-      document.getElementById('subtotalText').textContent = `£${subtotal}`;
-      document.getElementById('savingsText').textContent = `-£${savings}`;
-      document.getElementById('finalTotalText').textContent = `£${total}`;
-
-      const savingsRow = document.getElementById('savingsRow');
-      const discountBox = document.getElementById('discountBox');
-      const discountMsg = document.getElementById('discountMsg');
-      const discountCounter = document.getElementById('discountCounter');
-
-      if (hasDiscount) {
-        savingsRow.classList.remove('hidden');
-        discountBox.className = 'rounded-2xl p-3.5 bg-emerald-950/45 border border-emerald-500/40 text-xs flex items-center justify-between gap-3';
-        discountMsg.innerHTML = lang === 'en'
-          ? '<span class="text-emerald-300 font-semibold">✦ 3+ Areas Package Discount Active!</span>'
-          : '<span class="text-emerald-300 font-semibold">✦ Desconto de Pacote 3+ Áreas Ativo!</span>';
-        discountCounter.textContent = '✓ 3+';
-      } else {
-        savingsRow.classList.add('hidden');
-        discountBox.className = 'rounded-2xl p-3.5 bg-luz-surface border border-white/10 text-xs flex items-center justify-between gap-3';
-        discountMsg.textContent = copy[lang].discountPrompt;
-        discountCounter.textContent = `${count} / 3`;
-      }
-
-      const mobileBar = document.getElementById('mobileStickyBar');
-      if (count > 0) {
-        mobileBar.classList.remove('hidden');
-        document.getElementById('mobileBarCount').textContent = lang === 'en'
-          ? `${count} ${count === 1 ? 'area' : 'areas'} selected${hasDiscount ? ' • 3+ Discount' : ''}`
-          : `${count} ${count === 1 ? 'área selecionada' : 'áreas selecionadas'}${hasDiscount ? ' • Desconto 3+' : ''}`;
-        document.getElementById('mobileBarTotal').textContent = `£${total}`;
-      } else {
-        mobileBar.classList.add('hidden');
-      }
+      document.getElementById('subtotalVal').textContent = `£${subtotal}`;
+      document.getElementById('discountVal').textContent = `-£${estSavings}`;
+      document.getElementById('totalVal').textContent = `£${finalEst}`;
+      document.getElementById('discountLine').classList.toggle('hidden', !qualifies);
+      document.getElementById('multiProgress').textContent = qualifies ? '✓ 3+' : `${count}/3`;
+      document.getElementById('multiText').textContent = qualifies
+        ? 'Multi-area discount applies (3+ areas)'
+        : 'Select 3+ areas for multi-area discount';
     }
 
-    function sendBookingWhatsApp() {
-      const items = treatments.filter(t => selected.has(t.id));
-      const name = document.getElementById('clientNameInput').value.trim();
-      const profile = document.getElementById('profileSelect').value;
-      const day = document.getElementById('daySelect').value;
+    function openWhatsAppBooking() {
+      const chosen = services.filter(s => picked.has(s.id));
+      const name = document.getElementById('guestName').value.trim();
+      const clientKind = document.getElementById('clientKind').value;
+      const dayPref = document.getElementById('dayPref').value;
 
-      if (items.length === 0) {
-        const msg = lang === 'en'
-          ? `Hi LUZ Laser Studio!${name ? ` My name is ${name}.` : ''} I'd like to book a laser hair removal session in London.`
-          : `Olá LUZ Laser Studio!${name ? ` Meu nome é ${name}.` : ''} Gostaria de agendar uma sessão de depilação a laser em Londres.`;
-        window.open(`https://wa.me/447411553340?text=${encodeURIComponent(msg)}`, '_blank');
+      if (chosen.length === 0) {
+        const text = `Hi LUZ Laser Studio!${name ? ` My name is ${name}.` : ''} I'd like to book a laser session (${clientKind}, ${dayPref}).`;
+        window.open(`https://wa.me/447411553340?text=${encodeURIComponent(text)}`, '_blank');
         return;
       }
 
-      const subtotal = items.reduce((acc, item) => acc + item.price, 0);
-      const hasDiscount = items.length >= 3;
-      const total = hasDiscount ? subtotal - Math.round(subtotal * 0.15) : subtotal;
-      const lines = items.map(i => `• ${lang === 'en' ? i.en : i.pt} (£${i.price})`).join('\n');
+      const subtotal = chosen.reduce((acc, s) => acc + s.price, 0);
+      const qualifies = chosen.length >= 3;
+      const finalEst = qualifies ? subtotal - Math.round(subtotal * 0.15) : subtotal;
+      const listText = chosen.map(s => `- ${s.name} (£${s.price})`).join('\n');
 
-      const message = lang === 'en'
-        ? `Hi LUZ Laser Studio!${name ? ` I'm ${name}.` : ''} I'd like to book a session:\n\n` +
-          `Selected Areas (${items.length}):\n${lines}\n\n` +
-          `• Profile: ${profile}\n` +
-          `• Preferred Day: ${day}\n` +
-          `• Estimated Total: £${total}${hasDiscount ? ' (with 3+ areas discount)' : ''}\n\n` +
-          `What times do you have available?`
-        : `Olá LUZ Laser Studio!${name ? ` Sou ${name}.` : ''} Gostaria de agendar uma sessão:\n\n` +
-          `Áreas Selecionadas (${items.length}):\n${lines}\n\n` +
-          `• Perfil: ${profile}\n` +
-          `• Dia de Preferência: ${day}\n` +
-          `• Total Estimado: £${total}${hasDiscount ? ' (com desconto 3+ áreas)' : ''}\n\n` +
-          `Quais horários vocês têm disponíveis?`;
+      const text =
+        `Hi LUZ Laser Studio!${name ? ` I'm ${name}.` : ''} I'd like to book a session:\n\n` +
+        `${listText}\n\n` +
+        `Client: ${clientKind}\n` +
+        `Preferred day: ${dayPref}\n` +
+        `Estimated total: £${finalEst}${qualifies ? ' (3+ areas discount)' : ''}\n\n` +
+        `Could you share available slots?`;
 
-      window.open(`https://wa.me/447411553340?text=${encodeURIComponent(message)}`, '_blank');
+      window.open(`https://wa.me/447411553340?text=${encodeURIComponent(text)}`, '_blank');
     }
 
-    renderAreas();
-    updateSummary();
+    renderList();
+    refreshSummary();
   </script>
 </body>
 </html>
